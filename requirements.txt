@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+scipy
+scikit-learn
+streamlit
+pillow
+python-dotenv
+requests
+groq
+PyMuPDF

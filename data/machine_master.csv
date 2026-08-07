@@ -1,0 +1,9 @@
+Machine_ID,Machine_Type,Manufacturer,Install_Year,Rated_CT_Sec,Scheduled_Hours_Day,Criticality
+CNC-01,VMC,NEXA CNC,2018,72,22.5,High
+CNC-02,VMC,NEXA CNC,2018,72,22.5,High
+CNC-03,VMC,NEXA CNC,2019,68,22.5,High
+CNC-04,VMC,NEXA CNC,2019,68,22.5,Medium
+CNC-05,HMC,TORQ Manufacturing,2020,64,22.5,High
+CNC-06,HMC,TORQ Manufacturing,2020,64,22.5,High
+CNC-07,HMC,TORQ Manufacturing,2021,61,22.5,Medium
+CNC-08,HMC,TORQ Manufacturing,2022,61,22.5,Medium

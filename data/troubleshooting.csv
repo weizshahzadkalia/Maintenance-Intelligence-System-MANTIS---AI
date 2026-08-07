@@ -1,0 +1,15 @@
+Failure_Category,Component,Failure_Mode,Symptom,Possible_Cause,Recommended_Action,Typical_Repair_Min
+Mechanical,Spindle,Bearing Wear,Abnormal vibration and spindle temperature,Bearing degradation,Replace bearing and verify spindle alignment,105
+Mechanical,Spindle,Excessive Vibration,High vibration during machining,Spindle/tool imbalance,"Inspect spindle, rebalance tool and check alignment",55
+Mechanical,Tool Changer,Tool Jam,Automatic tool change cycle incomplete,Tool changer misalignment,Realign tool changer and inspect mechanism,70
+Mechanical,Ball Screw,Backlash,Axis positioning accuracy deteriorated,Ball screw wear,Adjust preload or replace ball screw,150
+Electrical,Servo Motor,Servo Alarm,Axis movement stopped with servo alarm,Servo drive or motor fault,Inspect servo system and reset/replace faulty unit,65
+Electrical,Encoder,Position Error,Axis cannot reach commanded position,Encoder contamination or degradation,Clean encoder and recalibrate axis,50
+Electrical,Power Supply,Voltage Fault,Machine control power interrupted,Power supply degradation,Inspect electrical supply and replace faulty module,75
+Hydraulic,Hydraulic Pump,Low Pressure,Hydraulic pressure below operating limit,Pump wear or internal leakage,Inspect hydraulic circuit and replace worn pump,120
+Hydraulic,Valve,Valve Stuck,Hydraulic actuator response delayed,Contamination in hydraulic valve,Clean or replace valve and inspect oil condition,80
+Cooling,Coolant Pump,Low Flow,Coolant flow below required level,Pump degradation or blockage,Inspect coolant circuit and service pump,45
+Cooling,Filter,Filter Clogged,Coolant pressure reduced,Filter contamination,Replace filter and inspect coolant condition,30
+Pneumatic,Air Valve,Low Air Pressure,Pneumatic actuator movement unstable,Air leakage or valve degradation,Inspect air circuit and service valve,40
+Control,PLC,Communication Error,Machine modules lose communication,PLC/network connection fault,Inspect connectors and communication modules,60
+Control,Sensor,Sensor Failure,Machine sequence interrupted by sensor alarm,Sensor contamination or failure,"Clean, adjust, or replace sensor",35
